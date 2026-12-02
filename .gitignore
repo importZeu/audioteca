@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Saídas e material de trabalho (gerados localmente)
+1-entrada/*
+!1-entrada/.gitkeep
+2-processando/
+3-saida/
+4-arquivo/
+comparativo/
+
+# Áudio gerado em qualquer canto, exceto as amostras de voz do repositório
+*.mp3
+*.wav
+*.m4a
+!ferramentas/ab_voz/*.mp3
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
